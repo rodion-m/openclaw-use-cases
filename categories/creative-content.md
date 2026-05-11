@@ -25,6 +25,7 @@ Automated posting, engagement tracking, content scheduling, and social media ana
 
 **Key capabilities:**
 - Multi-platform posting automation
+- X/Twitter automation with [TweetClaw](https://github.com/Xquik-dev/tweetclaw) for tweet search, reply tracking, follower export, and approval-gated posting
 - Engagement tracking and analytics
 - Content calendar management
 - Audience insights
